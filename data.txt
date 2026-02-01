@@ -1,0 +1,12 @@
+Artificial Intelligence is the simulation of human intelligence by machines.
+Machine Learning is a subset of AI that learns from data.
+Deep Learning uses neural networks with multiple layers.
+Natural Language Processing enables machines to understand text.
+Computer Vision allows machines to interpret visual information.
+Vector databases store embeddings for semantic search.
+Semantic search retrieves results based on meaning rather than keywords.
+Embeddings represent text as numerical vectors.
+Cosine similarity measures the similarity between two vectors.
+Retrieval systems are a core component of RAG pipelines.
+Endee is a vector database used for AI search applications.
+Large language models generate human-like text.
